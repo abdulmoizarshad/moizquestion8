@@ -1,0 +1,22 @@
+// Q8 — Interactive feature: keyword search filter
+// Filters the project cards live as the user types, matching against
+// each card's title, organization, and category (data-keywords attribute).
+
+const input = document.getElementById('keyword-search');
+const cards = Array.from(document.querySelectorAll('.project-card'));
+const noResults = document.getElementById('no-results');
+const noResultsTerm = document.getElementById('no-results-term');
+
+input.addEventListener('input', () => {
+  const term = input.value.trim().toLowerCase();
+  let visibleCount = 0;
+
+  cards.forEach(card => {
+    const matches = term === '' || card.dataset.keywords.includes(term);
+    card.classList.toggle('hidden', !matches);
+    if (matches) visibleCount++;
+  });
+
+  noResultsTerm.textContent = input.value.trim();
+  noResults.classList.toggle('hidden', visibleCount !== 0 || term === '');
+});
