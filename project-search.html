@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fieldwork — Find a project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          teal: { 50:'#E1F5EE', 100:'#9FE1CB', 200:'#5DCAA5', 400:'#1D9E75', 600:'#0F6E56', 700:'#0F766E', 800:'#085041', 900:'#04342C' },
+          coral: { 50:'#FAECE7', 400:'#D85A30', 800:'#4A1B0C' },
+          sand: { 50:'#F7F5F0', 100:'#F1EFE8', 200:'#E4E1D6', 400:'#B4B2A9' },
+          ink: { 900:'#111827', 600:'#4B5563' }
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-sand-50 font-body text-ink-900 antialiased">
+
+<!-- Navigation / header -->
+<header class="sticky top-0 z-30 bg-sand-50/90 backdrop-blur border-b border-sand-200">
+  <div class="max-w-[1280px] mx-auto flex items-center justify-between px-5 md:px-10 h-16">
+    <a href="#" class="flex items-center gap-2 font-display font-700 text-lg tracking-tight">
+      <span class="w-8 h-8 rounded-lg bg-teal-700 text-white flex items-center justify-center font-display font-600 text-sm">F</span>
+      Fieldwork
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink-600">
+      <a href="#" class="text-ink-900">Discover</a>
+      <a href="#" class="hover:text-ink-900">Categories</a>
+      <a href="#" class="hover:text-ink-900">My applications</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <button class="hidden md:inline-flex h-10 items-center px-4 rounded-lg bg-teal-700 text-white text-sm font-medium hover:bg-teal-800 transition">
+        Start a project
+      </button>
+      <button class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-sand-200" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero / search -->
+<section class="max-w-[1280px] mx-auto px-5 md:px-10 pt-10 md:pt-16 pb-8 md:pb-12">
+  <p class="text-xs font-medium uppercase tracking-wider text-teal-700 mb-3">312 open projects in Sindh</p>
+  <h1 class="font-display font-600 text-[28px] leading-[1.15] md:text-5xl md:leading-[1.1] max-w-xl">
+    Find work worth showing up for.
+  </h1>
+  <p class="text-ink-600 mt-3 md:mt-4 text-[15px] md:text-lg max-w-md md:max-w-lg">
+    Browse verified community projects near you and apply in minutes — no résumé required.
+  </p>
+
+  <!-- search bar -->
+  <div class="mt-6 md:mt-8 bg-white border border-sand-200 rounded-2xl p-3 md:p-2 flex flex-col md:flex-row gap-2 md:items-center shadow-sm">
+    <div class="flex items-center gap-2 flex-1 px-3 h-11 md:h-12">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4B5563" stroke-width="2" class="shrink-0"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" placeholder="Search projects, e.g. river cleanup" class="w-full outline-none text-sm placeholder:text-ink-600/70 bg-transparent">
+    </div>
+    <div class="hidden md:block w-px h-6 bg-sand-200"></div>
+    <div class="flex items-center gap-2 flex-1 px-3 h-11 md:h-12">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4B5563" stroke-width="2" class="shrink-0"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <select class="w-full outline-none text-sm bg-transparent text-ink-600">
+        <option>Karachi, Sindh</option>
+        <option>Lahore, Punjab</option>
+        <option>Remote</option>
+      </select>
+    </div>
+    <button class="h-11 md:h-12 px-6 rounded-xl bg-teal-700 text-white text-sm font-medium hover:bg-teal-800 transition">
+      Search projects
+    </button>
+  </div>
+
+  <!-- filter chips -->
+  <div class="flex flex-wrap gap-2 mt-4">
+    <button class="h-8 px-3 rounded-full bg-teal-700 text-white text-xs font-medium">All</button>
+    <button class="h-8 px-3 rounded-full border border-sand-200 bg-white text-xs font-medium text-ink-600">Environment</button>
+    <button class="h-8 px-3 rounded-full border border-sand-200 bg-white text-xs font-medium text-ink-600">Education</button>
+    <button class="h-8 px-3 rounded-full border border-sand-200 bg-white text-xs font-medium text-ink-600">Health</button>
+    <button class="h-8 px-3 rounded-full border border-sand-200 bg-white text-xs font-medium text-ink-600">Weekend only</button>
+  </div>
+</section>
+
+<!-- Project cards -->
+<section class="max-w-[1280px] mx-auto px-5 md:px-10 pb-16 md:pb-24">
+  <div class="flex items-center justify-between mb-4 md:mb-6">
+    <h2 class="font-display font-600 text-lg md:text-xl">Open near you</h2>
+    <a href="#" class="text-sm text-teal-700 font-medium">View all</a>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+
+    <!-- Card 1 -->
+    <article class="bg-white border border-sand-200 rounded-2xl overflow-hidden flex flex-col hover:border-sand-400 transition">
+      <div class="h-36 bg-teal-100 flex items-center justify-center">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#085041" stroke-width="1.6"><path d="M12 2s7 6.5 7 12a7 7 0 0 1-14 0c0-5.5 7-12 7-12z"/></svg>
+      </div>
+      <div class="p-4 flex flex-col gap-2 flex-1">
+        <span class="text-[11px] font-medium text-teal-800 bg-teal-50 w-fit px-2 py-0.5 rounded-full">Environment</span>
+        <h3 class="font-display font-600 text-[15px] leading-snug">River cleanup volunteer</h3>
+        <p class="text-xs text-ink-600">Karachi Green Network</p>
+        <div class="flex items-center gap-3 text-xs text-ink-600 mt-1">
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M17 21v-2a4 4 0 0 0-3-3.87"/><path d="M1 21v-2a4 4 0 0 1 3-3.87"/></svg>18/25 spots</span>
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>Sat, 12 Jul</span>
+        </div>
+        <button class="mt-3 h-10 rounded-lg border border-teal-700 text-teal-700 text-sm font-medium hover:bg-teal-50 transition">Apply</button>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="bg-white border border-sand-200 rounded-2xl overflow-hidden flex flex-col hover:border-sand-400 transition">
+      <div class="h-36 bg-coral-50 flex items-center justify-center">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#4A1B0C" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </div>
+      <div class="p-4 flex flex-col gap-2 flex-1">
+        <span class="text-[11px] font-medium text-coral-800 bg-coral-50 w-fit px-2 py-0.5 rounded-full">Education</span>
+        <h3 class="font-display font-600 text-[15px] leading-snug">After-school reading mentor</h3>
+        <p class="text-xs text-ink-600">Roshni Learning Circle</p>
+        <div class="flex items-center gap-3 text-xs text-ink-600 mt-1">
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M17 21v-2a4 4 0 0 0-3-3.87"/><path d="M1 21v-2a4 4 0 0 1 3-3.87"/></svg>6/10 spots</span>
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>Weekly, ongoing</span>
+        </div>
+        <button class="mt-3 h-10 rounded-lg border border-teal-700 text-teal-700 text-sm font-medium hover:bg-teal-50 transition">Apply</button>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="bg-white border border-sand-200 rounded-2xl overflow-hidden flex flex-col hover:border-sand-400 transition">
+      <div class="h-36 bg-sand-100 flex items-center justify-center">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2C2C2A" stroke-width="1.6"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7z"/></svg>
+      </div>
+      <div class="p-4 flex flex-col gap-2 flex-1">
+        <span class="text-[11px] font-medium text-ink-600 bg-sand-100 w-fit px-2 py-0.5 rounded-full">Health</span>
+        <h3 class="font-display font-600 text-[15px] leading-snug">Mobile clinic registration desk</h3>
+        <p class="text-xs text-ink-600">Sehat First Trust</p>
+        <div class="flex items-center gap-3 text-xs text-ink-600 mt-1">
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="7" r="4"/><path d="M17 21v-2a4 4 0 0 0-3-3.87"/><path d="M1 21v-2a4 4 0 0 1 3-3.87"/></svg>3/8 spots</span>
+          <span class="flex items-center gap-1"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/></svg>Sun, 13 Jul</span>
+        </div>
+        <button class="mt-3 h-10 rounded-lg border border-teal-700 text-teal-700 text-sm font-medium hover:bg-teal-50 transition">Apply</button>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="border-t border-sand-200 py-8">
+  <p class="text-center text-xs text-ink-600">Fieldwork · Karachi, Pakistan</p>
+</footer>
+
+</body>
+</html>
